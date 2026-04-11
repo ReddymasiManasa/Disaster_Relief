@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "321102428363",
+    "project_id": "safeher-e5d6b",
+    "storage_bucket": "safeher-e5d6b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:321102428363:android:8b74cf90dafd0319efc34e",
+        "android_client_info": {
+          "package_name": "EmergencyHer_123.SafeHer"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAZctaorZvbpp4zfTkCti0X3HMuNvFV6kw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
